@@ -1,0 +1,23 @@
+{
+  "test_balanced_accuracy": 0.7453629285016878,
+  "test_macro_f1": 0.5667487282382646,
+  "test_weighted_f1": 0.6540561132604914,
+  "num_classes": 8,
+  "class_names": [
+    "MEL",
+    "NV",
+    "BCC",
+    "AK",
+    "BKL",
+    "DF",
+    "VASC",
+    "SCC"
+  ],
+  "num_train": 17731,
+  "num_val": 3800,
+  "num_test": 3800,
+  "model": "EfficientNet-B0 + CBAM + Focal Loss",
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs_trained": 14
+}
